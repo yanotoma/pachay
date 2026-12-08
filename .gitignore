@@ -1,0 +1,12 @@
+node_modules/
+.output/
+.vinxi/
+.nitro/
+dist/
+build/
+.env
+.env.*
+!.env.example
+.amplify/
+*.log
+.DS_Store
